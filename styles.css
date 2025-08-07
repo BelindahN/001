@@ -1,0 +1,28 @@
+.class{
+    background-color: red;
+    color: aliceblue;
+    text-align: center;
+}
+.one{
+    background-color: papayawhip;
+    align-content: center;
+    border:6px solid red;
+    border-top: none;
+    margin: 4px;
+    padding: 40px;
+}
+.table{
+    border-bottom: solid black;
+}
+.blue{
+    color: blue;
+}
+.image{
+    background-color: papayawhip;
+}
+.two{
+    text-align: center;
+}
+/* .table{ */
+    border: 2px;
+}
